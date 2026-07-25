@@ -13,15 +13,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BizBotz — Think Better. Validate.",
+  title: "BizBotz Lab — Working Gen AI Builds",
   description:
-    "Personal cognitive amplification. AI that makes you think better — verifiably, not just perceptibly.",
+    "Live Gen AI portfolio: Azure AI Foundry RAG, Copilot Studio agents, and the evaluation discipline behind them. Proof decides the platform.",
   openGraph: {
-    title: "BizBotz — Think Better. Validate.",
+    title: "BizBotz Lab — Working Gen AI Builds",
     description:
-      "Personal cognitive amplification. AI that makes you think better — verifiably, not just perceptibly.",
-    url: "https://bizbotz.org",
-    siteName: "BizBotz",
+      "Live Gen AI portfolio: Azure AI Foundry RAG, Copilot Studio agents, and the evaluation discipline behind them. Proof decides the platform.",
+    url: "https://lab.bizbotz.ai",
+    siteName: "BizBotz Lab",
     type: "website",
   },
 };
